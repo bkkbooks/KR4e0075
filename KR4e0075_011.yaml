@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4e0075/krp/v1/juan/11
+seq: 11
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 跋我先長史貞白公生平所為文夥矣遘難而後始冺焉無傳也間藏片楮復讋於禁而重秘之猗歟忠孝遺文不光後世其何觀焉伯祥系托宗祏自惟謭劣居恒以不能張公為歉幸從網解之餘時獲緒言而雜出不倫保無終化烏有乎因集先後所採者以夀諸梓而竊綴一言於貂末伯祥惟人貌文名掞藻摛華汗牛充梀聽睹一時足侈迨歿而靡不與其人俱銷沈也乃今公往矣而睠兹遺言猶凜凛有生氣何哉是蓋公之存固身植大節而以其人為文即公之亡亦世拂餘風而以其文為人以文為人而見公之為人於公之為文矣嗚呼公寧有生死哉公寧有生死哉嘉靖庚子春奉議大夫福建建寧府同知從孫伯祥頓首謹跋
+  hash: sha256:5e01bb935921e7f87f0b3791907302e1d881802127319dfb5573191994e9fd9d
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4e0075_WYG_011-1a, image: WYG1235/WYG1235-0802c.png}
+metadata:
+  title: 貞白遺稿
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-25 00:18:35.530999'
+  juan_title: 跋
+  source:
+    repository: kanripo
+    path: KR4e0075/KR4e0075_011.txt
+hash: sha256:5cf7ad610b2dc219d28caa6db6cfeeaf45a0c552ed94e1abf52a49f5f119aad8
